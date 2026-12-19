@@ -4,7 +4,7 @@ from typing import List, Dict, Union, Any
 from config import get_config
 from utils.database import initialize_database, get_all_wallpapers, search_wallpapers
 
-app = Flask(__name__, template_folder=".")
+app = Flask(__name__)
 cfg = get_config()
 app.config.from_object(cfg)
 
